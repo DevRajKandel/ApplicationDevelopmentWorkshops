@@ -1,0 +1,16 @@
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\OperatorsAndControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\OperatorsAndControlFlow.AssemblyInfoInputs.cache
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\OperatorsAndControlFlow.AssemblyInfo.cs
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\OperatorsAndControlFlow.csproj.CoreCompileInputs.cache
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\bin\Debug\net11.0\OperatorsAndControlFlow.exe
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\bin\Debug\net11.0\OperatorsAndControlFlow.deps.json
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\bin\Debug\net11.0\OperatorsAndControlFlow.runtimeconfig.json
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\bin\Debug\net11.0\OperatorsAndControlFlow.runtimeconfig.dev.json
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\bin\Debug\net11.0\OperatorsAndControlFlow.dll
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\bin\Debug\net11.0\OperatorsAndControlFlow.pdb
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\OperatorsAndControlFlow.dll
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\refint\OperatorsAndControlFlow.dll
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\OperatorsAndControlFlow.pdb
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\OperatorsAndControlFlow.genruntimeconfig.cache
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\ref\OperatorsAndControlFlow.dll
+D:\Year 3 Computing\Application Development\Week 3 Tutorial\OperatorsAndControlFlow\obj\Debug\net11.0\Operator.1907AEA8.Up2Date
