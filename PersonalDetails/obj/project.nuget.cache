@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Y/jL/WnNgKM=",
+  "success": true,
+  "projectFilePath": "D:\\Year 3 Computing\\Application Development\\Week1Tutorial\\PersonalDetails\\PersonalDetails.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dev-Admin\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Dev-Admin\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Dev-Admin\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Dev-Admin\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
