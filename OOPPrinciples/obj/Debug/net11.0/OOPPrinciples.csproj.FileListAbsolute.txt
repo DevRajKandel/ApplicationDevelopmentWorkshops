@@ -1,0 +1,16 @@
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.AssemblyInfoInputs.cache
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.AssemblyInfo.cs
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.csproj.CoreCompileInputs.cache
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.exe
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.deps.json
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.runtimeconfig.json
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.runtimeconfig.dev.json
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.dll
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.pdb
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.dll
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\refint\OOPPrinciples.dll
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.pdb
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.genruntimeconfig.cache
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\ref\OOPPrinciples.dll
+D:\Year 3 Computing\Application Development\Week 5-20261208T013543Z-1-001\Week 5\OOPPrinciples\obj\Debug\net11.0\OOPPrinc.DD51F9E7.Up2Date
