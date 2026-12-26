@@ -1,0 +1,20 @@
+@page "/profile"
+
+<h1>Student profile</h1>
+
+<img src="@photoPath" alt="Student photo" width="200" />
+
+<p><strong>Student name:</strong> @studentName</p>
+<p><strong>Course name:</strong> @courseName</p>
+<p><strong>Batch year:</strong> @batchYear</p>
+
+@code {
+    // TODO: declare photoPath, studentName, courseName, batchYear with the values above
+
+    public string photoPath = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVUr_nb6gZEYrUD9Ka2Eo-Z6iOKmvF-K96H1nftRbRg&s";
+    public string studentName = "MR X";
+    public string courseName = "IT";
+    public int batchYear = 12;
+    
+
+}
