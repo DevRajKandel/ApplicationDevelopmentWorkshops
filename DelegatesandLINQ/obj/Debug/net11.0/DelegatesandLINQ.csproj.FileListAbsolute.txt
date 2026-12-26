@@ -1,0 +1,16 @@
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\bin\Debug\net11.0\DelegatesandLINQ.exe
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\bin\Debug\net11.0\DelegatesandLINQ.deps.json
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\bin\Debug\net11.0\DelegatesandLINQ.runtimeconfig.json
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\bin\Debug\net11.0\DelegatesandLINQ.runtimeconfig.dev.json
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\bin\Debug\net11.0\DelegatesandLINQ.dll
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\bin\Debug\net11.0\DelegatesandLINQ.pdb
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\DelegatesandLINQ.GeneratedMSBuildEditorConfig.editorconfig
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\DelegatesandLINQ.AssemblyInfoInputs.cache
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\DelegatesandLINQ.AssemblyInfo.cs
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\DelegatesandLINQ.csproj.CoreCompileInputs.cache
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\DelegatesandLINQ.dll
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\refint\DelegatesandLINQ.dll
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\DelegatesandLINQ.pdb
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\DelegatesandLINQ.genruntimeconfig.cache
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\ref\DelegatesandLINQ.dll
+D:\Year 3 Computing\Application Development\Week 6\Week 6\DelegatesandLINQ\obj\Debug\net11.0\Delegate.0BC6BBA9.Up2Date
