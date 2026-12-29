@@ -1,0 +1,11 @@
+﻿<ContentPage xmlns:local="clr-namespace:MauiBlazorUi"
+             xmlns:components="clr-namespace:MauiBlazorUi.Components"
+             x:Class="MauiBlazorUi.MainPage">
+
+    <BlazorWebView x:Name="blazorWebView" HostPage="wwwroot/index.html">
+        <BlazorWebView.RootComponents>
+            <RootComponent Selector="#app" ComponentType="{x:Type components:Routes}" />
+        </BlazorWebView.RootComponents>
+    </BlazorWebView>
+
+</ContentPage>
